@@ -42,7 +42,4 @@ resource "aws_instance" "my_instance" {
   }
 }
 
-# Step 5: Output the instance's public IP
-output "instance_public_ip" {
-  value = aws_instance.my_instance.public_ip
-}
+
